@@ -1,0 +1,11 @@
+F:\utopia\DummyBankingCore\bin\Release\net10.0\DummyBankingCore.deps.json
+F:\utopia\DummyBankingCore\bin\Release\net10.0\DummyBankingCore.dll
+F:\utopia\DummyBankingCore\bin\Release\net10.0\DummyBankingCore.pdb
+F:\utopia\DummyBankingCore\obj\Release\net10.0\DummyBankingCore.GeneratedMSBuildEditorConfig.editorconfig
+F:\utopia\DummyBankingCore\obj\Release\net10.0\DummyBankingCore.AssemblyInfoInputs.cache
+F:\utopia\DummyBankingCore\obj\Release\net10.0\DummyBankingCore.AssemblyInfo.cs
+F:\utopia\DummyBankingCore\obj\Release\net10.0\DummyBankingCore.csproj.CoreCompileInputs.cache
+F:\utopia\DummyBankingCore\obj\Release\net10.0\DummyBankingCore.dll
+F:\utopia\DummyBankingCore\obj\Release\net10.0\refint\DummyBankingCore.dll
+F:\utopia\DummyBankingCore\obj\Release\net10.0\DummyBankingCore.pdb
+F:\utopia\DummyBankingCore\obj\Release\net10.0\ref\DummyBankingCore.dll
